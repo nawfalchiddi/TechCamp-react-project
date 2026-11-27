@@ -48,7 +48,7 @@ export default function Registration() {
       </div>
 
       {/* Main Glass Card */}
-      <div className="p-6 sm:p-8 rounded-2xl bg-zinc-900/70 backdrop-blur-md border border-white/10 shadow-[0_0_40px_rgba(124,58,237,0.15)]">
+      <div className="p-6 sm:p-8 rounded-2xl bg-violet-900 backdrop-blur-md border border-white/10 shadow-[0_0_40px_rgba(124,58,237,0.15)]">
         
         {/* 3-Step Progress Bar (Hidden on Success Screen) */}
         {step <= 3 && (
