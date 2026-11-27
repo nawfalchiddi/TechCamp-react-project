@@ -106,12 +106,7 @@ return (
 
 
 
-        {/* the personal part */}
-        <div className='pt-[5vh] w-[80%] pl-[10%] '>
-                    <h3 className='font-bold font-mono'>LEARN FROM THE BEST</h3>
-            <p className='text-sky-400'>Diverse tech mentors with reanisiors.</p>
-
-        </div>
+   
 
 {/* the personal cards */}
 <Personal/>

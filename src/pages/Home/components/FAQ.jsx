@@ -2,14 +2,14 @@ import React from "react";
 
 export default function Faq() {
   return (
-    <section id="faq" className="max-w-3xl mx-auto px-6 py-20">
+    <section id="faq" className=" w-full  mx-auto px-6 py-20 bg-blue-950">
       <h2 className="text-3xl font-bold text-white mb-8">
-        Frequently Asked Questions
+        Frequently asked questions
       </h2>
 
       <div className="space-y-4">
         
-        {/* Question 1 (starts open because of the word "open") */}
+        {/* question 1  */}
         <details open className="group rounded-2xl bg-gray-700 border border-white/10 p-5">
           <summary className="flex items-center justify-between font-medium text-white cursor-pointer list-none">
             <span>Is this bootcamp good for junior developers?</span>
@@ -18,11 +18,11 @@ export default function Faq() {
             </span>
           </summary>
           <p className="mt-3 text-sm text-white">
-            Yes! Basic HTML, CSS, and JavaScript are all you need to start.
+            yes Basic HTML, CSS, and JavaScript are all you need to start.
           </p>
         </details>
 
-        {/* Question 2 */}
+        {/* question 2 */}
         <details className="group rounded-2xl bg-gray-700 border border-white/10 p-5">
           <summary className="flex items-center justify-between font-medium text-white cursor-pointer list-none">
             <span>Can I change my track later?</span>
@@ -35,7 +35,7 @@ export default function Faq() {
           </p>
         </details>
 
-        {/* Question 3 */}
+        {/* question 3 */}
         <details className="group rounded-2xl bg-gray-700 border border-white/10 p-5">
           <summary className="flex items-center justify-between font-medium text-white cursor-pointer list-none">
             <span>What do I need to bring?</span>

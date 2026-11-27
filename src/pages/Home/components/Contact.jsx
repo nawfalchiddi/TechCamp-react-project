@@ -6,7 +6,7 @@ export default function Footer() {
     <footer id="contact" className="border-t border-white/10 bg-[#09090B] text-zinc-400">
       <div className="max-w-6xl mx-auto px-6 py-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
         
-        {/* Column 1: Brand */}
+   
         <div>
           <h3 className="text-lg font-bold text-white tracking-tight">
             SYNAPSE <span className="text-violet-400">BOOTCAMP</span>
@@ -16,7 +16,7 @@ export default function Footer() {
           </p>
         </div>
 
-        {/* Column 2: Quick Links */}
+       
         <div>
           <h4 className="text-sm font-semibold text-white uppercase tracking-wider">
             Sections
@@ -40,7 +40,7 @@ export default function Footer() {
           </ul>
         </div>
 
-        {/* Column 3: Contact Info */}
+       
         <div>
           <h4 className="text-sm font-semibold text-white uppercase tracking-wider">
             Contact
@@ -59,7 +59,7 @@ export default function Footer() {
           </ul>
         </div>
 
-        {/* Column 4: Social Links */}
+     
         <div>
           <h4 className="text-sm font-semibold text-white uppercase tracking-wider">
             Follow Us

@@ -16,7 +16,7 @@ function PageHeader() {
 
             </ul>
 
-        <button className=' pb-[1vh] mt-[1vh] rounded-lg  bg-transparent m-1vh text-white border w-[10%] items-center text-xl font-mono'>Discover</button>
+        <button className=' pb-[1vh] mt-[1vh] rounded-lg  bg-transparent m-1vh text-white border w-[10%] items-center text-xl font-mono relative right-[7%]'>Discover</button>
 
         </div>
         </>

@@ -6,7 +6,14 @@ import { ImLinkedin } from "react-icons/im";
 
 function Personal(){
     return(
-         <div className='pt-[5vh] w-[90%] grid grid-cols-4 justify-items-center justify-self-center'>
+       <div className="border-t border-gray-600 backdrop-blur-xs mt-[4vh]">
+             {/* the personal part */}
+        <div className='pt-[5vh] w-[80%] pl-[10%] '>
+                    <h3 className='font-bold font-mono text-white'>LEARN FROM THE BEST</h3>
+            <p className='text-sky-400'>Diverse tech mentors with reanisiors.</p>
+
+        </div>
+          <div className=' pt-[5vh] w-[100%] grid grid-cols-4 justify-items-center justify-self-center  pb-[5vh]'>
 
 {/* first person */}
 <div className=' rounded-lg text-white w-[70%] bg-gradient-to-b from-gray-500 to-gray-900 py-[2%] pr-[3%] pl-[3%] pb-[3%]'>
@@ -81,6 +88,8 @@ function Personal(){
 {/* the end of the fourth info */}
 
         </div>
+       </div> 
+       
     )
 }
 
