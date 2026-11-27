@@ -2,7 +2,7 @@ import React from "react";
 
 export default function Faq() {
   return (
-    <section id="faq" className=" w-full  mx-auto px-6 py-20 bg-blue-950">
+    <section id="faq" className=" w-full  mx-auto px-6 py-20 bg-gradient-to-r from-black to-sky-950">
       <h2 className="text-3xl font-bold text-white mb-8 ml-[25%]">
         Frequently asked questions
       </h2>
@@ -17,7 +17,7 @@ export default function Faq() {
               +
             </span>
           </summary>
-          <p className="mt-3 pl-[1%] pb-[1%] pt-[1%] bg-black text-sm text-violet-400">
+          <p className="mt-3 rounded-lg pl-[1%] pb-[1%] pt-[1%] bg-black text-sm text-violet-400">
             yes Basic HTML, CSS, and JavaScript are all you need to start.
           </p>
         </details>
@@ -30,7 +30,7 @@ export default function Faq() {
               +
             </span>
           </summary>
-          <p className="mt-3 pl-[1%] pb-[1%] pt-[1%] bg-black text-sm text-violet-400">
+          <p className="mt-3 rounded-lg pl-[1%] pb-[1%] pt-[1%] bg-black text-sm text-violet-400">
             Yes, you can switch tracks anytime up to 2 days before the event.
           </p>
         </details>
@@ -43,7 +43,7 @@ export default function Faq() {
               +
             </span>
           </summary>
-          <p className="mt-3 pl-[1%] pb-[1%] pt-[1%] text-sm bg-black text-violet-400">
+          <p className=" rounded-lg mt-3 pl-[1%] pb-[1%] pt-[1%] text-sm bg-black text-violet-400">
             Just a laptop with VS Code and Node.js installed.
           </p>
         </details>
